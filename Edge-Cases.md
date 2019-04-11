@@ -1,0 +1,1 @@
+- Somebody could lock up players by making a proposal with many players
